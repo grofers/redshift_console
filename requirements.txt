@@ -1,5 +1,5 @@
 click==1.1
-tornado==4.1
+tornado==6.5
 futures==2.2.0
 pyyaml==3.11
 psycopg2==2.6
